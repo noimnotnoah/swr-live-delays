@@ -1,10 +1,12 @@
 {
-  "date": "2026-11-28",
-  "onTime": 0,
+  "date": "2026-11-29",
+  "onTime": 1,
   "delayed": 0,
   "cancelled": 0,
-  "seenServiceIds": [],
-  "lastUpdated": "2026-11-28T23:52:10.738883+00:00",
+  "seenServiceIds": [
+    "11180114WATRLMN_"
+  ],
+  "lastUpdated": "2026-11-29T04:14:11.388535+00:00",
   "stationsMonitored": [
     "WAT",
     "CLJ",
