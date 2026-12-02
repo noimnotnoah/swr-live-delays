@@ -916,5 +916,14 @@
     "total": 209,
     "pctOnTime": 88,
     "pctDisrupted": 12
+  },
+  {
+    "date": "2026-12-01",
+    "onTime": 2,
+    "delayed": 0,
+    "cancelled": 0,
+    "total": 2,
+    "pctOnTime": 100,
+    "pctDisrupted": 0
   }
 ]
