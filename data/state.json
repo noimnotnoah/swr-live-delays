@@ -1,12 +1,13 @@
 {
-  "date": "2026-12-06",
-  "onTime": 1,
+  "date": "2026-12-07",
+  "onTime": 2,
   "delayed": 0,
   "cancelled": 0,
   "seenServiceIds": [
-    "11409435PSEA____"
+    "11432549WOKING__",
+    "11433210PSEA____"
   ],
-  "lastUpdated": "2026-12-06T21:17:26.222480+00:00",
+  "lastUpdated": "2026-12-07T02:35:20.289267+00:00",
   "stationsMonitored": [
     "WAT",
     "CLJ",
