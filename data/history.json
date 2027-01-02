@@ -1033,5 +1033,14 @@
     "total": 215,
     "pctOnTime": 98,
     "pctDisrupted": 2
+  },
+  {
+    "date": "2027-01-01",
+    "onTime": 191,
+    "delayed": 6,
+    "cancelled": 0,
+    "total": 197,
+    "pctOnTime": 97,
+    "pctDisrupted": 3
   }
 ]
